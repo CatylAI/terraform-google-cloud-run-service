@@ -2,7 +2,7 @@
 # balancers, scaled to zero when idle, with nobody allowed to invoke it yet.
 # A consumer sources the module by tag:
 #   source  = "CatylAI/cloud-run-service/google"
-#   version = "0.1.0"
+#   version = "0.2.0"
 module "api" {
   source = "../.."
 
